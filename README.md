@@ -11,8 +11,6 @@ Instead of cluttering your system with dozens of separate installs, the entire e
 
 ---
 
-**[🛒 Official Storefront (Payhip)](https://payhip.com/morphscreations)** &nbsp;•&nbsp; **[📦 Releases & Source (GitHub)](https://github.com)** &nbsp;•&nbsp; **[☕ Ko-fi](https://ko-fi.com/morph699)** &nbsp;•&nbsp; **[💳 PayPal](https://paypal.me/morph699)**
-
 </div>
 
 ---
@@ -113,7 +111,7 @@ A lightweight, zero-bloat arcade workstation bringing together procedural physic
 ### ☕ Support Independent Development
 Morphs Creations is built independently with a focus on software that respects your privacy, hardware resources, and time.
 
-**[🛒 Official Storefront (Payhip)](https://payhip.com)** &nbsp;|&nbsp; **[📦 Releases & Source (GitHub)](https://github.com)**  
+**[🛒 Official Storefront (Payhip)](https://payhip.com)** &nbsp;|&nbsp;
 **[☕ Buy a Coffee on Ko-fi](https://ko-fi.com)** &nbsp;|&nbsp; **[💳 Tip via PayPal](https://paypal.me)**
 
 *Thank you for supporting independent, tracker-free software!*
