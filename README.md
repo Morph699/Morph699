@@ -1,109 +1,121 @@
 <div align="center">
+<img width="524" height="522" alt="image" src="https://github.com/user-attachments/assets/99584963-f2a4-4198-ac8f-ee763178cc1d" />
 
 # 🐉 MORPHS CREATIONS
+### *"Zero Bloat. Zero Telemetry. 100% Offline. Pure Performance."*
 
-**"Zero Bloat. Zero Telemetry. 100% Offline. Pure Performance."**
+An independent software and digital engineering studio crafting lightweight, hyper-optimized utilities, creative workstations, and distraction-free mobile arcades.
 
-Independent software & digital engineering studio building **35** lightweight utilities, creative workstations, and distraction-free arcades.
-
-</div>
-
-Your hardware belongs to you, and your data never leaves your device (unless you choose the tempfiles upload option).
-
-## 🛡️ Core Pillars
-
-- **100% Offline-First & Air-Gapped:** Runs in local RAM or device storage with no logins, tracking pings, or cloud dependencies.
-- **Privacy by Architectural Design:** Client-side execution with zero third-party telemetry, ad-trackers, or data harvesting.
-- **Zero-Bloat, Instant-Launch Runtimes:** Portable single-file HTML/Web2Android/PWA engines and native Windows PowerShell/WinForms binaries with Per-Monitor High-DPI awareness.
-- **Universal 11-Theme Vault & Real-Time Mixer:** 10 WCAG AAA presets (from Nordic Frost and Dark Stealth to Matrix Green and Cyber Yellow) plus Slot #11 Dynamic Theme Mixer with contrast protection.
-- **Hardware Notch Safe-Zone Buffer:** Instant `52px` hazard buffer for punch-hole and notch displays on mobile workstations.
-- **In-Memory Bare-Metal Hot Resets:** Factory data resets run purely in RAM—zero page refreshes, zero broken webview bridges.
-
-## 🗂️ Application Catalogue (35 Apps)
-
-<details>
-<summary><strong>I. Unified Multi-Suite Hubs (3)</strong> — Android / Web & Windows</summary>
-
-1. **Morphs MasterSuite** *(Android / Web & Windows)* — 21-in-1 mobile workstation (IndexedDB vault in RAM) & 10-tool native WinForms desktop hub.
-2. **Morphs GamerSuite** *(Android / Web & Windows)* — 8-in-1 hybrid arcade with 3D WebGL kinetic stages and offline physics sandboxes; zero ads or micro-transactions.
-3. **Morphs PhotoSuite** *(Android / Web)* — 4-in-1 air-gapped media suite bundling DupeSweep, EXIF-Zero, PhotoSort, and FileRenamer.
-
-</details>
-
-<details>
-<summary><strong>II. Privacy, Security & Forensic Utilities (4)</strong> — Android / Web & Windows</summary>
-
-4. **Morphs DataVault** *(Android / Windows)* — Offline safe using PBKDF2-SHA256 (310,000 rounds), AES-256-GCM/CBC, auto-lock sentry, and clipboard burn guards.
-5. **Morphs SteganoShield** *(Android / Windows)* — Hides text and binary files inside photos using an STG1 37-byte envelope, Mulberry32 PRNG scrambler, and noise dithering.
-6. **Morphs EXIF-Zero** *(Android / Web)* — Strips GPS, camera serials, timestamps, and device fingerprints, with conversion, target-size squishing, and Privacy Risk Radar.
-7. **Morphs DupeSweep** *(Android / Web)* — Perceptual dHash duplicate photo finder that filters low-res artifacts and packs duplicates into Zero-RAM ZIP archives.
-
-</details>
-
-<details>
-<summary><strong>III. System Maintenance, Repair & Deployment (4)</strong> — Windows Desktop Native</summary>
-
-8. **Morphs SysRescue** *(Windows Native)* — CBS and Minidump crash parsers, Theme Shield DISM/SFC repair, offline WSUS deployment, and 3-step WinRE Studio builder.
-9. **Morphs Toolbox** *(Windows Native)* — 40-tool portable repair suite across 17 categories with in-memory OS fixes, magic-byte validators, and process monitors.
-10. **Morphs WinTweaker** *(Windows Native)* — 54+ bi-directional Windows 10/11 tweaks, pre-flight registry snapshots, rollback, SetupAPI ghost cleaner, and Update sentinels.
-11. **Morphs Post-Installer (MorphsWPI)** *(Windows Native)* — Unattended provisioning with dual-arch binary scanners, stack discovery, and 5 tuning tiers.
-
-</details>
-
-<details>
-<summary><strong>IV. Creative Studios, Audio & AI Creation (6)</strong> — Android / Web & Windows</summary>
-
-12. **Morphs Asset Forge & Icon Master** *(Android / Windows)* — 3D Euclidean chroma knockout, 7-frame `.ico` compiler (16px–256px), and SVG compound path tracer.
-13. **Morphs Image Gen** *(Android / Windows)* — Neural diffusion, meme & AI studio with custom API key bypasses, dual-compare AI Arena stitching, and watermark removal/inpainting.
-14. **Morphs FocusFlow Studio** *(Android / Windows)* — 8 mathematical DSP synth engines (Binaural Beats, Pink Noise, Tibetan Bowls, Rain, Drone, Crickets, Desk Fan, Campfire), Pomodoro, and vector HUD clocks.
-15. **Morphs MixForge Studio** *(Android / Web)* — Dual-deck pocket DJ console with crossfading, 8-pad soundboard, ambient beds, bass auto-ducking, and lossless MP3 recording.
-16. **Morphs Motion Studio** *(Android / Windows)* — 5-plane 3D/4D parallax stage creator with gyroscope sway, particle emitters, and 10-second looping video exports.
-17. **Morphs Glitch & ASCII Lab** *(Android / Web)* — Classic ASCII and 8-dot Braille rasterizers, RGB aberration, VHS scanline tears, 11 Unicode font styles, and 3-band Zalgo text glitcher.
-
-</details>
-
-<details>
-<summary><strong>V. Hardware Diagnostics & Field Instruments (5)</strong> — Android / Web</summary>
-
-18. **Morphs Android Doctor** *(Android / Web)* — Multi-touch digitizer matrices, ghost-touch traps, USB-C acoustic dB analysis, 3D WebGL GPU stress tests, and thermal triage.
-19. **Morphs Signal Matrix** *(Android / Web)* — 0–160 µT tri-axis EMF gauge, 1024-bin ultrasonic acoustic FFT analyzer, and AR viewfinder mapping.
-20. **Morphs NetPulse** *(Android / Web)* — 4-second signal heartbeat, 0–1000 Mbps gauge, WebRTC STUN leak detector, local port scanners, and CIDR calculators.
-21. **Morphs FieldKit** *(Android / Web)* — Dual-axis spirit level, card-calibrated caliper ruler, high-candela screen lighting, and trade unit converters.
-22. **Morphs Item Identifier** *(Android / Web)* — 1.0x–8.0x camera zoom, Pantone 5-swatch palette extractor, batch scan queue, and IMDb reference bridges.
-
-</details>
-
-<details>
-<summary><strong>VI. Developer Tools & Daily Productivity (5)</strong> — Android / Web & Windows</summary>
-
-23. **Morphs CalcPad** *(Android / Web)* — Scientific calculator with a secret-PIN stealth vault for AES-256-GCM encrypted notes and markdown.
-24. **Morphs CodePad** *(Android / Web)* — Zero-lag multi-block code assembler and script merger built for mobile screens.
-25. **Morphs DevToolkit** *(Windows Native)* — Real-time RegEx tester, lenient HTML5/XML/JSON/SQL formatters, JWT inspector, and hash verifiers (MD5, SHA1, SHA256, SHA512).
-26. **Morphs FileRenamer** *(Android / Web)* — Stack up to 12 rename rules with live diff previews and direct ZIP export.
-27. **Morphs Chronos** *(Android / Web)* — Offline interval timer, alarm, 84-day streak visualizer, and lap stopwatch.
-
-</details>
-
-<details>
-<summary><strong>VII. The Arcade: Physics & Kinetic Experiments (8)</strong> — Android / Web & Windows</summary>
-
-28. **Morphs 3D Cube Studio** *(Android / Web & Windows)* — 3D WebGL spatial simulation with dynamic shader lighting and geometric physics.
-29. **Morphs BounceSynth** *(Android / Web)* — 2D musical physics sandbox generating synth tones, polyrhythms, and chord progressions.
-30. **Morphs KaleidoPad** *(Android / Web)* — Multi-axis radial symmetry mandala canvas with neon palettes and particle bloom.
-31. **Morphs Luminal Roll** *(Android / Web & Windows)* — Kinetic Fog Rush 3D rolling physics game with atmospheric audio and procedural obstacles.
-32. **Morphs NeonFluid** *(Android / Web)* — Multi-touch 2D Navier-Stokes fluid dynamics simulator with vorticity confinement.
-33. **Morphs PixelSand** *(Android / Web)* — Falling-sand cellular automata with 11 reactive elements and accelerometer gravity tilt.
-34. **Morphs ReflexArcade** *(Android / Web)* — 5 millisecond reaction games: F1 Lights Out, Chimp Memory Grid, Stroop Trap, Blind 10.000s, and Sequence Simon.
-35. **Morphs Single Thumb 2048** *(Android / Web & Windows)* — Classic 4×4 puzzle tuned for one-handed mobile play.
-
-</details>
-
-## ☕ Support Independent Development
-
-- Official Commerce Storefront: https://payhip.com/morphscreations
-- Tip via PayPal: https://paypal.me/morph699
-- Buy a Coffee on Ko-fi: https://ko-fi.com/morph699
+**Your hardware belongs to you, and your data never leaves your device.**  
+Instead of cluttering your system with dozens of separate installs, the entire ecosystem is unified into **two zero-bloat command centers**.
 
 ---
 
-<sub>Thank you sincerely for supporting independent, tracker-free software!</sub>
+**[🛒 Official Storefront (Payhip)](https://payhip.com/morphscreations)** &nbsp;•&nbsp; **[📦 Releases & Source (GitHub)](https://github.com)** &nbsp;•&nbsp; **[☕ Ko-fi](https://ko-fi.com/morph699)** &nbsp;•&nbsp; **[💳 PayPal](https://paypal.me/morph699)**
+
+</div>
+
+---
+
+## 🛡️ Core Architectural Pillars
+
+<details>
+<summary><strong>Click to expand Core Architecture & Design Standards</strong></summary>
+<br>
+
+* **100% Offline-First & Air-Gapped:** Engineered to function entirely offline in local RAM or device storage—no mandatory logins, no tracking pings, and no cloud roundtrips for offline tools.
+* **Privacy by Architectural Design:** Zero third-party analytics, zero ad-trackers, and zero data harvesting.
+* **Zero-Bloat, Instant-Launch Runtimes:** Portable single-file HTML/PWA engines on mobile and native WinForms/PowerShell binaries with Per-Monitor High-DPI awareness and UAC privilege separation on Windows.
+* **Universal 11-Theme Vault & Real-Time Mixer:** Every suite includes 10 WCAG AAA accessibility palettes (from *Nordic Frost* and *Dark Stealth* to *Matrix Green* and *Cyber Yellow*) plus **Slot #11 Dynamic Theme Mixer** for real-time RGB blending with automated `4.5:1` contrast protection.
+* **Hardware Notch Safe-Zone & Bare-Metal RAM Resets:** Mobile hubs feature a `52px` punch-hole/notch buffer and pure-RAM factory resets with zero page reloads.
+
+</details>
+
+---
+
+## 🗂️ The Two Unified Command Centers
+
+### 1. 🛠️ Morphs MasterSuite
+**21-in-1 Mobile & Web Workstation + 10-Tool Windows Desktop Hub**  
+Consolidates your entire utility, privacy, creative, and system administration toolbox into one unified interface—running via an air-gapped IndexedDB RAM sandbox on Android/Web and native multi-process WinForms on Windows *(including cross-platform editions of AssetForge, DataVault, FocusFlow, Image Gen, and SteganoShield)*.
+
+<details>
+<summary><strong>📱 Mobile & Web Workstation — 21 Offline Tools (Click to Expand)</strong></summary>
+<br>
+
+1. **Morphs Android Doctor (📱)** — 3-room hardware diagnostic lab with 8 quick checks, 13 hardware benches (digitizer matrix, ghost touch trap, dB acoustics, camera sensor), and forensic WebGL thermal stress tests.
+2. **Morphs Asset Forge & Icon Master (🔮)** *(Also on Windows Desktop)* — Euclidean 3D chroma knockout engine, 7-frame multi-res `.ico` binary compiler (16px to 256px), and SVG compound vector path tracer.
+3. **Morphs CalcPad (🧮)** — Dual-surface scientific calculator with persistent tape and a PIN-activated, zero-knowledge encrypted stealth vault (PBKDF2/AES-256-GCM) for private notes.
+4. **Morphs Chronos (⏱️)** — Tactical interval timer with oversized touch targets, 84-day habit streak matrix, sub-millisecond lap stopwatch, and Web Audio alarms.
+5. **Morphs CodePad (📝)** — Multi-block code assembler, continuous script merger, and developer scratchpad built for zero-lag mobile code recombination.
+6. **Morphs DataVault (🛡️)** *(Also on Windows Desktop)* — Air-gapped credential safe utilizing PBKDF2-SHA256 (310,000 rounds) and AES-256-GCM/CBC encryption with auto-lock sentry and procedural QR generation.
+7. **Morphs DupeSweep (🧹)** — Perceptual 64-bit dHash image deduplicator with low-resolution filters, smart auto-keep logic, and Zero-RAM split ZIP repackaging.
+8. **Morphs EXIF-Zero (🧼)** — Forensic client-side metadata stripper (purging EXIF, IPTC, XMP), format converter (JPEG/WebP/PNG), Target-KB squisher, and privacy risk radar.
+9. **Morphs FieldKit (📐)** — Tactile workshop instrument featuring a 2-axis spirit level with tare calibration, top-down edge caliper, torch driver, and trade converters.
+10. **Morphs FileRenamer (🏷️)** — On-device batch renaming engine supporting 12 procedural rules (regex, numbering, date stamps), folder flattening, live diff previews, and ZIP export.
+11. **Morphs FocusFlow Studio (🎧)** *(Also on Windows Desktop)* — Productivity environment driven by 8 procedural DSP audio synthesis engines (binaural alpha, rain, drone, stream), Pomodoro stepper, and vector HUD clocks.
+12. **Morphs Glitch & ASCII Lab (👾)** — Retro visual distortion lab featuring RGB channel shift, VHS tracking tears, CRT scanlines, 8-dot Unicode Braille converters, and a 3-band Zalgo engine.
+13. **Morphs Image Gen (🎨)** *(Also on Windows Desktop)* — Neural diffusion studio with custom API key bypass, AI Arena dual comparison / rate-limit interceptors, watermark inpainting, and Meme Studio.
+14. **Morphs Item Identifier (🔍)** — Camera-driven visual recognition tool with 1.0x–8.0x hardware zoom, bandwidth saver downsampling, Pantone 5-swatch palette picker, and IMDb bridge.
+15. **Morphs MixForge Studio (🎛️)** — Mobile DJ console featuring dual scratch-sensitive turntables, an 8-pad soundboard, 8 procedural ambient beds with auto-ducking, and real-time MP3 recording.
+16. **Morphs Motion Studio (🌊)** — Kinetic 5-plane 4D parallax depth stage (1000px perspective) with dual-plane separation, gyroscope sway, 32 particles, and 10s looping video export.
+17. **Morphs NetPulse (🌐)** — Air-gapped network diagnostics suite featuring a 4-second live signal heartbeat, 0–1000 Mbps gauge, radio strips, 32-port scanner, and WebRTC STUN leak checks.
+18. **Morphs PhotoSort (🗂️)** — High-performance photo triage station with non-blocking IndexedDB session caching, BlazeFace/COCO-SSD local people filtering, and Zero-RAM ZIP packing.
+19. **Morphs Signal Matrix (📡)** — Sensor radar combining a tri-axis EMF magnetometer (0–160 µT with audio Geiger alerts), ultrasonic 1024-bin acoustic FFT spectrogram, and AR viewfinder.
+20. **Morphs SteganoShield (🛡️)** *(Also on Windows Desktop)* — Carrier steganography armor utilizing an STG1 37-byte RGB LSB envelope, PBKDF2/AES-256 payload encryption, Mulberry32 pixel scrambler, and noise dithering.
+21. **Morphs VidSquish (🗜️)** — Client-side video compressor and transcoder that shrinks oversized clips for messaging platforms or converts footage into animated GIFs and uncompressed frames 100% locally in RAM.
+
+</details>
+
+<details>
+<summary><strong>💻 Windows Desktop Workstation — 10 Native Utilities (Click to Expand)</strong></summary>
+<br>
+
+1. **Morphs AssetForge** *(User Mode | Windows & Android/Web)* — Euclidean 3D chroma knockout engine, 7-frame multi-resolution `.ico` binary compiler (16px to 256px), and SVG compound vector path tracer.
+2. **Morphs DataVault** *(User Mode | Windows & Android/Web)* — Air-gapped PBKDF2-SHA256 (310,000 rounds) credential vault featuring AES-CBC + HMAC-SHA256 authenticated encryption, auto-lock sentry, and procedural QR generation.
+3. **Morphs DevToolkit** *(User Mode | Windows)* — 1440×930 developer workbench featuring Case Converters, HTML5/XML/JSON/SQL formatters, MD5/SHA1/SHA256/SHA512 hash verifiers, and RFC 7519 JWT inspectors.
+4. **Morphs FocusFlow** *(User Mode | Windows & Android/Web)* — 8 procedural DSP audio synthesis engines, real-time NAudio spectrum analyzer, Pomodoro stepper, integrated MP3 player deck, and vector HUD clocks.
+5. **Morphs Image Gen** *(User Mode | Windows & Android/Web)* — Neural diffusion studio with custom API key bypass, AI Arena dual comparison engine, watermark inpainting, and integrated Meme Studio.
+6. **Morphs Post-Installer / MorphsWPI** *(Administrator UAC | Windows)* — Portable Windows 10/11 first-boot software deployment engine with auto-package discovery, post-commands, and 36+ system tweaks.
+7. **Morphs SteganoShield** *(User Mode | Windows & Android/Web)* — Carrier image steganography utilizing an STG1 37-byte RGB LSB envelope, PBKDF2/AES encryption, Mulberry32 pixel scrambler, and 20x difference heatmaps.
+8. **Morphs Win SysRescue** *(Administrator UAC | Windows)* — Deep forensic system repair station with CBS/Minidump log parsers, Theme Shield DISM/SFC repairs, 3-step WinRE studio, and offline WSUS `wsusscn2.cab` updating.
+9. **Morphs Win Toolbox** *(Administrator UAC | Windows)* — 17-category IT administration workstation housing 40 silent in-memory OS repairs, magic-byte binary header validators, and a 3-thread `curl.exe` runspace pool.
+10. **Morphs WinTweaker** *(Administrator UAC | Windows)* — Zero-bloat Windows customizer providing 54+ bi-directional OS tweaks with pre-flight `.reg` snapshots, ghost device cleaners, and storage benchmarks.
+
+</details>
+
+---
+
+### 2. 🎮 Morphs GamerSuite
+**9-in-1 Hybrid Arcade & Physics Lab**  
+A lightweight, zero-bloat arcade workstation bringing together procedural physics simulations, reaction gyms, and kinetic cloud/offline games into a single cohesive command center—with zero ads, zero micro-transactions, and zero wait times.
+
+<details>
+<summary><strong>🕹️ Complete 9-Game Arcade Catalog — Alphabetical (Click to Expand)</strong></summary>
+<br>
+
+1. **Morphs 3D Cube Studio (🎲)** *(Online WebGL Cloud Viewport / Offline HTML Override)* — Interactive 3D kinetic spatial simulation featuring real-time dynamic shaders, rotational momentum physics, and low-latency WebGL canvas rendering.
+2. **Morphs BounceSynth (🎵)** *(Offline Tactile Physics Sandbox)* — 2D musical ballistic sandbox utilizing 3-substep Euler physics (up to 40 active balls and 160 particle sparks) where collisions against length-mapped drawn lines generate procedural Web Audio tones and synth scales.
+3. **Morphs KaleidoPad (✨)** *(Offline Generative Canvas Studio)* — Neon radial symmetry and mandala art sandbox translating continuous touch or mouse gestures into multi-axis mirrored brush strokes, chromatic particle trails, and hypnotic visualizers.
+4. **Morphs Lemmings Arcade (⛏️)** *(Online Kinetic Cloud Stage / Local Override)* — Retro-inspired tactical pathfinding puzzle simulation where you direct marching lemming hordes across hazardous platforms using diggers, blockers, builders, bashers, and dynamic terrain demolition.
+5. **Morphs Luminal Roll (🌀)** *(Online WebGL Cloud Stage / Local Override)* — High-velocity kinetic fog rush 3D rolling physics game navigating momentum-based spherical movement through procedural obstacle courses and audio-reactive stages.
+6. **Morphs NeonFluid (🌊)** *(Offline 2D Navier-Stokes Dynamics)* — Real-time Eulerian fluid simulation powered by Jacobi pressure projection and multi-touch vorticity confinement on a `112 × 196` staggered grid with neon particle advection and gesture-driven ink swirls.
+7. **Morphs PixelSand (⏳)** *(Offline Cellular Automata)* — Falling-sand physics sandbox driven by a `192 × 240` `Uint32Array` state machine simulating 11 reactive elements (Sand, Water, Fire, Oil, Gunpowder, Acid, Ice, Wood, Steam, Smoke, Embers) with hardware accelerometer tilt steering.
+8. **Morphs ReflexArcade (⚡)** *(Offline Cognitive & Reaction Gym)* — 5-mode neuro-reaction testing suite powered by sub-millisecond `performance.now()` precision and Web Audio feedback (*F1 Lights Out*, *Chimp Grid*, *Stroop Trap*, *Blind 10.000s*, and *Sequence Simon*).
+9. **Morphs Single Thumb 2048 (🔢)** *(Offline Mobile Puzzle Arcade)* — Mobile-optimized, one-handed rendition of the 2048 number-tile puzzle featuring ergonomic bottom-docked directional touch zones, WASD/arrow bindings, and instantaneous animation loops.
+
+</details>
+
+---
+
+<div align="center">
+
+### ☕ Support Independent Development
+Morphs Creations is built independently with a focus on software that respects your privacy, hardware resources, and time.
+
+**[🛒 Official Storefront (Payhip)](https://payhip.com)** &nbsp;|&nbsp; **[📦 Releases & Source (GitHub)](https://github.com)**  
+**[☕ Buy a Coffee on Ko-fi](https://ko-fi.com)** &nbsp;|&nbsp; **[💳 Tip via PayPal](https://paypal.me)**
+
+*Thank you for supporting independent, tracker-free software!*
+
+</div>
